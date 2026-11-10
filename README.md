@@ -139,9 +139,11 @@ What did not work, as bench said it:
 From the Poly A1 catalogue, by its link — no git and no account needed:
 
 ```
-/plugin marketplace add https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json
+/plugin marketplace add https://github.com/vadimchernets/poly-a1-plugins/releases/latest/download/marketplace.json
 /plugin install decidecall@poly-a1
 ```
+
+If that address does not answer, the same file is at `https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json`.
 
 Then say what you want decided: "sort our support messages by team", "is Strands Decider worth it for us".
 

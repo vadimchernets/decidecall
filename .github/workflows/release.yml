@@ -1,7 +1,7 @@
 # Every `v*` tag becomes a GitHub release with `<plugin>-<version>.zip` attached - the file the
 # Poly A1 catalogue (github.com/vadimchernets/poly-a1-plugins) installs as an `archive` source,
 # with no git on the person's machine. The release is created complete, zip included, in one step,
-# so Zenodo (which archives every published release and mints its DOI) and the catalogue both see
+# so the catalogue sees
 # the finished release. Run by hand with a tag to attach the zip to a release that lacks it.
 name: release
 on:

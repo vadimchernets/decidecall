@@ -1,0 +1,14 @@
+{
+  "name": "Hausa",
+  "human_needed": "Mutum ne zai yanke wannan shawara (id {id}; mafi kyawun hasashe a yanzu: {guess}). Amsarsa za ta shiga cikin cache.",
+  "label_saved": "An adana: {answer}. Yanzu za a yanke shawara kan irin wannan saƙo daga cache, kyauta.",
+  "bench_file": "gwajin-shawarwari.md",
+  "bench_title": "Gwajin shawarwari",
+  "bench_examples": "Misalai",
+  "bench_auto": "An yanke ba tare da mutum ba (daidai)",
+  "bench_person": "An aika wa mutum",
+  "bench_cost": "Farashin shawara ɗaya",
+  "bench_baseline": "Farashin shawara ɗaya idan an ba da komai ga samfuri ɗaya",
+  "bench_tiers": "Abin da kowane mataki ya yanke",
+  "bench_negative": "Abin da bai yi aiki ba"
+}

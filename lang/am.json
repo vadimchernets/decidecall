@@ -1,0 +1,14 @@
+{
+  "name": "አማርኛ",
+  "human_needed": "ይህንን ውሳኔ አንድ ሰው ይወስናል (መታወቂያ {id}፤ እስካሁን ያለው ምርጥ ግምት: {guess})። የእሱ መልስ ወደ ካሽ ይገባል።",
+  "label_saved": "ተቀምጧል: {answer}። ተመሳሳይ መልዕክት አሁን ከካሽ በነፃ ይወሰናል።",
+  "bench_file": "የውሳኔ-ፍተሻ.md",
+  "bench_title": "የውሳኔዎች ፍተሻ",
+  "bench_examples": "ምሳሌዎች",
+  "bench_auto": "ያለ ሰው የተወሰኑ (ትክክል)",
+  "bench_person": "ለሰው የተላኩ",
+  "bench_cost": "የአንድ ውሳኔ ዋጋ",
+  "bench_baseline": "ሁሉም ወደ አንድ ሞዴል ቢሰጥ የአንድ ውሳኔ ዋጋ",
+  "bench_tiers": "እያንዳንዱ ደረጃ ምን ወሰነ",
+  "bench_negative": "ያልሰራው"
+}

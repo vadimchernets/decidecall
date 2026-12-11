@@ -1,0 +1,14 @@
+{
+  "name": "Filipino",
+  "human_needed": "Tao ang magpapasya rito (id {id}; pinakamainam na hula sa ngayon: {guess}). Mapupunta sa cache ang sagot niya.",
+  "label_saved": "Nai-save: {answer}. Ang kaparehong mensahe ay ipapasya na ngayon mula sa cache, libre.",
+  "bench_file": "pagsubok-ng-desisyon.md",
+  "bench_title": "Pagsubok ng mga desisyon",
+  "bench_examples": "Mga halimbawa",
+  "bench_auto": "Napagpasyahan nang walang tao (tama)",
+  "bench_person": "Ipinadala sa tao",
+  "bench_cost": "Presyo ng isang desisyon",
+  "bench_baseline": "Presyo ng isang desisyon kung lahat ay ibibigay sa iisang modelo",
+  "bench_tiers": "Ano ang napagpasyahan ng bawat hakbang",
+  "bench_negative": "Ano ang hindi gumana"
+}

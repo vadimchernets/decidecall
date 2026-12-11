@@ -1,0 +1,14 @@
+{
+  "name": "Bahasa Indonesia",
+  "human_needed": "Keputusan ini diambil oleh manusia (id {id}; tebakan terbaik sejauh ini: {guess}). Jawabannya akan masuk ke cache.",
+  "label_saved": "Tersimpan: {answer}. Pesan yang sama kini diputuskan dari cache, gratis.",
+  "bench_file": "uji-keputusan.md",
+  "bench_title": "Uji keputusan",
+  "bench_examples": "Contoh",
+  "bench_auto": "Diputuskan tanpa manusia (benar)",
+  "bench_person": "Dikirim ke manusia",
+  "bench_cost": "Biaya satu keputusan",
+  "bench_baseline": "Biaya satu keputusan jika semuanya diserahkan ke satu model",
+  "bench_tiers": "Apa yang diputuskan tiap tahap",
+  "bench_negative": "Apa yang tidak berhasil"
+}

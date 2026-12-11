@@ -1,0 +1,14 @@
+{
+  "name": "Tiếng Việt",
+  "human_needed": "Quyết định này do một người đưa ra (id {id}; dự đoán tốt nhất hiện tại: {guess}). Câu trả lời của họ sẽ được lưu vào bộ nhớ đệm.",
+  "label_saved": "Đã lưu: {answer}. Tin nhắn tương tự giờ sẽ được quyết định từ bộ nhớ đệm, miễn phí.",
+  "bench_file": "kiem-tra-quyet-dinh.md",
+  "bench_title": "Kiểm tra quyết định",
+  "bench_examples": "Ví dụ",
+  "bench_auto": "Quyết định không cần người (đúng)",
+  "bench_person": "Chuyển cho người",
+  "bench_cost": "Giá của một quyết định",
+  "bench_baseline": "Giá của một quyết định nếu giao hết cho một mô hình",
+  "bench_tiers": "Mỗi khâu đã quyết định gì",
+  "bench_negative": "Điều không hiệu quả"
+}

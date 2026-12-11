@@ -1,0 +1,14 @@
+{
+  "name": "Kiswahili",
+  "human_needed": "Uamuzi huu unafanywa na mtu (kitambulisho {id}; makadirio bora hadi sasa: {guess}). Jibu lake litawekwa kwenye akiba.",
+  "label_saved": "Imehifadhiwa: {answer}. Ujumbe unaofanana sasa utaamuliwa kutoka kwenye akiba, bila malipo.",
+  "bench_file": "jaribio-la-maamuzi.md",
+  "bench_title": "Jaribio la maamuzi",
+  "bench_examples": "Mifano",
+  "bench_auto": "Yaliyoamuliwa bila mtu (kwa usahihi)",
+  "bench_person": "Yaliyotumwa kwa mtu",
+  "bench_cost": "Gharama ya uamuzi mmoja",
+  "bench_baseline": "Gharama ya uamuzi mmoja kama kila kitu kingepelekwa kwa modeli moja",
+  "bench_tiers": "Kila hatua iliamua nini",
+  "bench_negative": "Yasiyofanikiwa"
+}

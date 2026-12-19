@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 — 2026-12-19
+
+- Interface text in nine more languages (ar, bn, id, ur, sw, fil, vi, ha, am): `lang/<code>.json`, so all 20 languages of the Poly app are covered. No skill changes.
+
 ## 0.1.6 — 2026-11-10
 
 - README only: the catalogue is added from its release file (https://github.com/vadimchernets/poly-a1-plugins/releases/latest/download/marketplace.json), so every install counts as a download of the release; the raw address stays as the fallback. A line asks for a star. No skill changes.

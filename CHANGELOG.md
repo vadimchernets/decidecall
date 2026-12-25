@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 — 2026-12-25
+
+- README only: the catalogue is added from its raw address (https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json); the releases/latest/download address answers 403 in Claude Code 2.1.358. No skill changes.
+
 ## 0.1.7 — 2026-12-19
 
 - Interface text in nine more languages (ar, bn, id, ur, sw, fil, vi, ha, am): `lang/<code>.json`, so all 20 languages of the Poly app are covered. No skill changes.

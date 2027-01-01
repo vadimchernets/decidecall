@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 — 2026-12-31
+
+- Clean-up only: archive metadata and an old archive note are gone. No skill changes.
+
 ## 0.1.8 — 2026-12-25
 
 - README only: the catalogue is added from its raw address (https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json); the releases/latest/download address answers 403 in Claude Code 2.1.358. No skill changes.
